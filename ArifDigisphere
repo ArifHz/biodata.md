@@ -1,0 +1,11 @@
+ 
+public class Test2 {public static void main(String[] args) 
+{
+            System.out.println("Nama: Mohammad Arif Hidayat");
+            System.out.println("Gender: Laki-Laki");
+            System.out.println("Alamat: Perumahan Asrikaton Indah H10/3");
+            System.out.println("Asal Sekolah: SMKN 8 Malang");
+            
+    }
+    
+}
